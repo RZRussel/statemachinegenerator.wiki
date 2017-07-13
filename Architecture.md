@@ -1,0 +1,1 @@
+Describe safe game architecture here
