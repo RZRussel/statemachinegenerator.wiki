@@ -1,1 +1,0 @@
-[Learn more about Architecture](https://github.com/RZRussel/statemachinegenerator/wiki/Architecture)
