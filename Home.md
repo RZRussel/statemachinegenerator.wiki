@@ -12,4 +12,4 @@ To describe properties [Temporal Logics](https://en.wikipedia.org/wiki/Temporal_
 
 To test Safegame tool in practice [Penguin Clash](https://github.com/RZRussel/statemachinegenerator/wiki/What-is-Penguin-Clash%3F) game specification was designed. The code for the [game model](https://github.com/RZRussel/statemachinegenerator/tree/master/resources) was written in a [special language](http://nusmv.fbk.eu/NuSMV/userman/v26/nusmv.pdf) supported by the NuSMV model checker. To run the model verification by yourself follow the recommendations from [Getting Started](https://github.com/RZRussel/statemachinegenerator).
 
-[Learn more about architecture](https://github.com/RZRussel/statemachinegenerator/wiki/Architecture)
+[Learn more about how it works](https://github.com/RZRussel/statemachinegenerator/wiki/Architecture)
