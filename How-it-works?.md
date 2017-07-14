@@ -10,4 +10,4 @@ Specification file contains text in [YAML](https://en.wikipedia.org/wiki/YAML) f
 
 Last ingredient to generate final game model is a test case. Test case is represented as NuSMV module containing game's initial configuration, transition block and definition of the LTL or CTL properties to verify. An example for Penguin Clash game can be found [here](https://github.com/RZRussel/statemachinegenerator/blob/master/resources/movement_behavior.smv).
 
-![Safegame tool sequence diagram](http://i67.tinypic.com/2rgewde.png)
+![Safegame tool sequence diagram](http://i66.tinypic.com/a2rfi0.png)
