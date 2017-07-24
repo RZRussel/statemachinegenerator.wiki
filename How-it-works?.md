@@ -8,7 +8,7 @@ Template file contains code in NuSMV language representing the game model, but e
 
 Specification file contains text in [YAML](https://en.wikipedia.org/wiki/YAML) format defining arguments needed to generate values for parameters from the template. Also specification file can contain a list of (key, value) pairs to provide default values for parameters. The list is passed under `insertions` key. The key consist of two pars separated by `.`: module name and tag. For example, under the key `Penguin.moved` list contains default value for the `moved` tag from the `Penguin` module. Any string can be provided as a value.  An example of the specification for the Penguin Clash game can be found [here](https://github.com/RZRussel/statemachinegenerator/blob/master/resources/specification.yaml).
 
-Last ingredient to generate final game model is a test case. Test case is represented as NuSMV module containing game's initial configuration, transition block and definition of the LTL or CTL properties to verify. An example for Penguin Clash game can be found [here](https://github.com/RZRussel/statemachinegenerator/blob/master/resources/movement_behavior.smv).
+Last ingredient to generate final game model is a test case. Test case is represented as NuSMV module containing game's initial configuration, transition block and definition of the LTL or CTL properties to verify. An example of test cases for the Penguin Clash game can be found [here](https://github.com/RZRussel/statemachinegenerator/blob/master/resources/movement_behavior.smv).
 
 High level view on work of the Safegame tool is provided below.
 
