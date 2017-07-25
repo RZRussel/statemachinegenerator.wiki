@@ -14,4 +14,4 @@ High level view on work of the Safegame tool is provided below.
 
 ![Safegame tool sequence diagram](http://i66.tinypic.com/a2rfi0.png)
 
-There are three main components which involve in final model creation process: parser, generators and compiler.
+There are three main components are involved in final model creation process: parser, generators and compiler.
