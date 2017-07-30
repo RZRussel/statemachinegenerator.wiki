@@ -24,4 +24,4 @@ As can be seen from the static view template file is parsed to the VerificationT
 
 YAML data from the specification file is transformed to the Specification object which encapsulates game actors' parameters and default values for tags. Static view of the Penguin Clash game is presented below.
 
-![Static view of the Penguin Clash specification](http://i63.tinypic.com/k0iwjt.png)
+![Static view of the Penguin Clash specification](https://i.imgur.com/sdmLqWa.png)
