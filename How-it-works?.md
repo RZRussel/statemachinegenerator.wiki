@@ -32,4 +32,4 @@ Finally, Compiler class object is created to generate final game model code for 
 
 ![Static view of the compiler component](https://i.imgur.com/BK4ReBR.png)
 
-[Learn more about how it works](https://github.com/RZRussel/statemachinegenerator/wiki/How-to-design-game-model%3F)
+[Learn more about how to design game model](https://github.com/RZRussel/statemachinegenerator/wiki/How-to-design-game-model%3F)
