@@ -20,8 +20,6 @@ Parser component is responsible for transforming data extracted from specificati
 
 ![Static view to parser component](http://i63.tinypic.com/28stwde.png)
 
-As can be seen from the static view template file is parsed to the VerificationTemplate object. Simple finite state machine is implemented to separate module's code from the single file. From each module code tags are extracted and Replacement objects are created. 
-
-YAML data from the specification file is transformed to the Specification object which encapsulates game actors' parameters and default values for tags. Static view of the Penguin Clash game is presented below.
+As can be seen from the static view template file is parsed to the VerificationTemplate object. Simple finite state machine is implemented to separate module's code from the single file. From each module code tags are extracted and Replacement objects are created. The same finite state machine implementation as for template file is used to extract module code from the test case file and encapsulate code string for each test case into single NuSMVModule object. YAML data from the specification file is transformed to the Specification object which contains game actors' parameters and default values for tags. Static view of the Penguin Clash game specification is presented below.
 
 ![Static view of the Penguin Clash specification](https://i.imgur.com/sdmLqWa.png)
