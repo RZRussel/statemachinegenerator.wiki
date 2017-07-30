@@ -16,6 +16,6 @@ High level view on work of the Safegame tool is provided below.
 
 There are three main components are involved in final model creation process: parser, generators and compiler.
 
-Parser component is responsible for transforming data from specification, template and test case files to internal representation to perform further processing.
+Parser component is responsible for transforming data extracted from specification, template and test case files to internal representation to perform further processing.
 
 ![Static view to parser component](http://i63.tinypic.com/28stwde.png)
