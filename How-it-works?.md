@@ -4,7 +4,7 @@ Usually game model depends on the set of the parameters. Such parameters can be,
 
 Based on formulated requirements input is represented by three parts: path to parametrized game model (template) file, path to game specification file and path to file with test cases. 
 
-Template file contains code in NuSMV language representing the game model, but explicit values of parameters are substituted with tags. Tag is a valid identifier (can contain ascii letters or `_`) surrounded with `@` symbol. For example, `@moved@`. An example of the template for the Penguin Clash game can be found [here](https://github.com/RZRussel/statemachinegenerator/blob/master/resources/template.smv). 
+Template file contains code in NuSMV language representing the game model, but explicit values of parameters are substituted with tags. Tag is a valid identifier (can contain ascii letters or `_`) surrounded with `@` symbol. For example, `@moved@`. An example of the template for the Penguin Clash game can be found [here](https://github.com/RZRussel/statemachinegenerator/blob/master/resources/template.smv).
 
 Specification file contains text in [YAML](https://en.wikipedia.org/wiki/YAML) format defining arguments needed to generate values for parameters from the template. Also specification file can contain a list of (key, value) pairs to provide default values for parameters. The list is passed under `insertions` key. The key consist of two parts separated by `.`: module name and tag. For example, under the key `Penguin.moved` list contains default value for the `moved` tag from the `Penguin` module. Any string can be provided as a value.  An example of the specification for the Penguin Clash game can be found [here](https://github.com/RZRussel/statemachinegenerator/blob/master/resources/specification.yaml).
 
@@ -27,3 +27,7 @@ As can be seen from the static view template file is parsed to the VerificationT
 Generator component is responsible for data creation from the specification. For example, for the Penguin Clash game set of all possible position offsets of the penguin is generated based on it's velocity or sequences of velocities to apply after penguin's collision to model ice friction are calculated based on all possible velocities and collision positions of the penguins. Generator component consists of the set of classes designed for each module from the template which contains tags. For each tag name belonging to module the method with the same name is created inside corresponding generator class. Static view of the generator component for the Penguin Clash game is given below.
 
 ![Static view of the generator component for the Penguin Clash game](https://i.imgur.com/W2Mbez8.png)
+
+Finally, Compiler class object is created to generate final game model code for NuSMV model checker from parsed specification, template and test case using generators. Tags from the VerificationTemplate object are iterated and are replaced either with default values from the Specification object or with the result of running the corresponding method of one of the generators. Static view of the compiler component is shown below.
+
+![Static view of the compiler component](https://i.imgur.com/BK4ReBR.png)
