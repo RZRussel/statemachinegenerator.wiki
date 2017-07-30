@@ -19,3 +19,9 @@ There are three main components are involved in final model creation process: pa
 Parser component is responsible for transforming data extracted from specification, template and test case files to internal representation to perform further processing.
 
 ![Static view to parser component](http://i63.tinypic.com/28stwde.png)
+
+As can be seen from the static view template file is parsed to the VerificationTemplate object. Simple finite state machine is implemented to separate module's code from the single file. From each module code tags are extracted and Replacement objects are created. 
+
+YAML data from the specification file is transformed to the Specification object which encapsulates game actors' parameters and default values for tags. Static view of the Penguin Clash game is presented below.
+
+![Static view of the Penguin Clash specification](http://i63.tinypic.com/k0iwjt.png)
