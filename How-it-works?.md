@@ -30,4 +30,4 @@ Generator component is responsible for data creation from the specification. For
 
 Finally, Compiler class object is created to generate final game model code for NuSMV model checker from parsed specification, template and test case using generators. Tags from the VerificationTemplate object are iterated and are replaced either with default values from the Specification object or with the result of running the corresponding method of one of the generators. Static view of the compiler component is shown below.
 
-![Static view of the compiler component](https://i.imgur.com/BK4ReBR.png)
+[Static view of the compiler component](https://i.imgur.com/BK4ReBR.png)
