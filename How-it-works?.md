@@ -24,4 +24,6 @@ As can be seen from the static view template file is parsed to the VerificationT
 
 ![Static view of the Penguin Clash specification](https://i.imgur.com/sdmLqWa.png)
 
+Generator component is responsible for data creation from the specification. For example, for the Penguin Clash game set of all possible position offsets of the penguin is generated based on it's velocity or sequences of velocities to apply after penguin's collision to model ice friction are calculated based on all possible velocities and collision positions of the penguins. Generator component consists of the set of classes designed for each module from the template which contains tags. For each tag name belonging to module the method with the same name is created inside corresponding generator class. Static view of the generator component for the Penguin Clash game is given below.
+
 ![Static view of the generator component for the Penguin Clash game](https://i.imgur.com/W2Mbez8.png)
